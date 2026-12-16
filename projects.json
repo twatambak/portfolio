@@ -1,0 +1,202 @@
+[
+  {
+    "id": "gow-sons-of-sparta",
+    "title": "God of War: Sons of Sparta",
+    "year": "2025–2026",
+    "category": "professional",
+    "tech": ["Unity", "C#", "PS5"],
+    "role": "Co-op Feature Lead · Mega Cat Studios",
+    "description": "Led the team that built and shipped the co-op multiplayer mode, and planned the stability work for one of the game's modes on PS5.",
+    "links": {}
+  },
+  {
+    "id": "wrestlequest",
+    "title": "WrestleQuest",
+    "year": "2023–2025",
+    "category": "professional",
+    "tech": ["Unity", "C#", "Xbox"],
+    "role": "Xbox Porting Lead · Mega Cat Studios",
+    "description": "Led the Xbox port through certification and post-launch support: performance, memory profiling and critical bug fixing.",
+    "links": {}
+  },
+  {
+    "id": "wcbm2",
+    "title": "World Championship Boxing Manager 2",
+    "year": "2022–2023",
+    "category": "professional",
+    "tech": ["Unity", "C#"],
+    "role": "Generalist Engineer · Mega Cat Studios",
+    "description": "Gameplay features, bug fixing and post-launch support.",
+    "links": {}
+  },
+  {
+    "id": "no-dead-ends",
+    "title": "No Dead Ends",
+    "year": "2025–",
+    "category": "indie",
+    "tech": ["Unity", "C#"],
+    "role": "Game Director & Lead Developer · Innominatum Digital",
+    "description": "Indie game in development, built around a collection of minigames. I set the vision and architecture and program the core systems.",
+    "links": {}
+  },
+  {
+    "id": "dash-and-swing",
+    "title": "Dash & Swing",
+    "year": "2023–2024",
+    "category": "indie",
+    "tech": ["Unity", "C#", "Xbox"],
+    "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
+    "description": "Gameplay features, UI and levels, and the whole Xbox port.",
+    "links": {}
+  },
+  {
+    "id": "soul-shifter",
+    "title": "Soul Shifter",
+    "year": "2020–2023",
+    "category": "indie",
+    "tech": ["Unity", "C#", "Xbox", "Pixel art"],
+    "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
+    "description": "Dungeon action game. I built combat and enemies, drew enemies, weapons and bosses in pixel art, and handled the Xbox port.",
+    "links": { "store": "https://innominatumdigital.itch.io/soul-shifter" }
+  },
+  {
+    "id": "abnormal-sea",
+    "title": "Abnormal Sea",
+    "year": "2025",
+    "category": "prototype",
+    "tech": ["Unity", "C#"],
+    "role": "Solo developer",
+    "description": "Arena action: fight waves of fish-like enemies.",
+    "links": { "itch": "https://t-ago.itch.io/abnormal-sea" },
+    "playableOn": "itch"
+  },
+  {
+    "id": "noel-slide",
+    "title": "Noel Slide",
+    "year": "2024",
+    "category": "prototype",
+    "tech": ["Unity", "C#"],
+    "role": "Solo developer",
+    "description": "Santa Claus slides down an ice track. A small holiday game.",
+    "links": { "itch": "https://t-ago.itch.io/noel-slide" },
+    "playableOn": "itch"
+  },
+  {
+    "id": "mar-de-ideias",
+    "title": "Mar de Ideias",
+    "year": "2020–2022",
+    "category": "prototype",
+    "tech": ["Construct 2"],
+    "role": "Developer",
+    "description": "Educational quiz game with 24 screens of questions and feedback.",
+    "links": { "itch": "https://t-ago.itch.io/mar-de-ideias" },
+    "playableOn": "itch",
+    "next": "Planned port to Pixi.js"
+  },
+  {
+    "id": "what-the-x",
+    "title": "What the X",
+    "year": "2026",
+    "category": "prototype",
+    "tech": ["Unity 6", "C#", "URP"],
+    "role": "Solo developer",
+    "description": "Math puzzle game with a procedurally animated cat. Built as a proof of concept for a casual mobile game.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "web-walk",
+    "title": "Web Walk",
+    "year": "2025",
+    "category": "prototype",
+    "tech": ["Unity 6", "C#", "URP"],
+    "role": "Solo developer",
+    "description": "Guide a spider across its web, from point to point.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "asimov-beat-dance",
+    "title": "Asimov Beat Dance",
+    "year": "2024",
+    "category": "prototype",
+    "tech": ["Unity", "C#"],
+    "role": "Solo developer",
+    "description": "Rhythm game prototype that spawns notes from the song's BPM and audio spectrum.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "draw-your-bow",
+    "title": "Draw Your Bow",
+    "year": "2023–2024",
+    "category": "prototype",
+    "tech": ["Unity", "C#"],
+    "role": "Solo developer",
+    "description": "Draw the shot with the mouse and hit the stickman targets.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "shop-cart-tower",
+    "title": "Shop Cart Tower",
+    "year": "2023",
+    "category": "prototype",
+    "tech": ["Unity", "C#"],
+    "role": "Solo developer",
+    "description": "Drag products from the shelves into the cart and stack them as high as you can.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "short-circuit",
+    "title": "Short Circuit",
+    "year": "2022–2023",
+    "category": "prototype",
+    "tech": ["Unity", "C#", "Input System"],
+    "role": "Solo developer",
+    "description": "2D platformer set in a laboratory, with ragdoll deaths and tilemap levels.",
+    "links": {},
+    "demo": null,
+    "next": "WebGL demo coming soon"
+  },
+  {
+    "id": "nikoto",
+    "title": "NIKOTO",
+    "year": "2022",
+    "category": "prototype",
+    "tech": ["Unity", "C#", "3D"],
+    "role": "Solo developer",
+    "description": "First-person survival horror about exploring a place that feels wrong, with hunger and thirst.",
+    "links": {},
+    "demo": null,
+    "next": "Demo or gameplay video coming soon"
+  },
+  {
+    "id": "little-buddies",
+    "title": "Little Buddies",
+    "year": "2019–2021",
+    "category": "prototype",
+    "tech": ["Construct 2"],
+    "role": "Solo developer",
+    "description": "Local two-player shooter: a cop and a robber fight on a platform stage.",
+    "links": { "repo": "https://github.com/twatambak/little-buddies" },
+    "next": "Planned port to Pixi.js"
+  },
+  {
+    "id": "pong",
+    "title": "Pong",
+    "year": "2020",
+    "category": "prototype",
+    "tech": ["Construct 2"],
+    "role": "Solo developer",
+    "description": "Pong against a bot or a friend on the same keyboard, with a tutorial and a victory screen.",
+    "links": { "repo": "https://github.com/twatambak/PongGame" },
+    "next": "Planned port to Pixi.js"
+  }
+]

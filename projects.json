@@ -4,10 +4,14 @@
     "title": "God of War: Sons of Sparta",
     "year": "2025–2026",
     "category": "professional",
-    "tech": [
-      "Unity",
-      "C#",
-      "PS5"
+    "skills": [
+      "unity",
+      "csharp",
+      "ps5",
+      "multiplayer",
+      "performance",
+      "leadership",
+      "agile"
     ],
     "role": "Co-op Feature Lead · Mega Cat Studios",
     "description": "Led the team that built and shipped the co-op multiplayer mode, and planned the stability work for one of the game's modes on PS5.",
@@ -23,10 +27,12 @@
     "title": "Backyard Baseball",
     "year": "2026",
     "category": "professional",
-    "tech": [
-      "Unity",
-      "C#",
-      "UI"
+    "skills": [
+      "unity",
+      "csharp",
+      "ui",
+      "bug-fixing",
+      "agile"
     ],
     "role": "Generalist Engineer · Mega Cat Studios",
     "description": "UI-focused bug fixing in fast cycles in the run-up to launch, inside an agile team.",
@@ -42,10 +48,16 @@
     "title": "WrestleQuest",
     "year": "2023–2025",
     "category": "professional",
-    "tech": [
-      "Unity",
-      "C#",
-      "Xbox"
+    "skills": [
+      "unity",
+      "csharp",
+      "xbox",
+      "porting",
+      "performance",
+      "certification",
+      "bug-fixing",
+      "post-launch",
+      "leadership"
     ],
     "role": "Xbox Porting Lead · Mega Cat Studios",
     "description": "Led the Xbox port through certification and post-launch support: performance, memory profiling and critical bug fixing.",
@@ -61,9 +73,12 @@
     "title": "World Championship Boxing Manager 2",
     "year": "2022–2023",
     "category": "professional",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "gameplay",
+      "bug-fixing",
+      "post-launch"
     ],
     "role": "Generalist Engineer · Mega Cat Studios",
     "description": "Gameplay features, bug fixing and post-launch support.",
@@ -79,9 +94,12 @@
     "title": "No Dead Ends",
     "year": "2025–",
     "category": "indie",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "architecture",
+      "gameplay",
+      "leadership"
     ],
     "role": "Game Director & Lead Developer · Innominatum Digital",
     "description": "Indie game in development, built around a collection of minigames. I set the vision and architecture and program the core systems.",
@@ -97,10 +115,15 @@
     "title": "Dash & Swing",
     "year": "2023–2024",
     "category": "indie",
-    "tech": [
-      "Unity",
-      "C#",
-      "Xbox"
+    "skills": [
+      "unity",
+      "csharp",
+      "xbox",
+      "gameplay",
+      "ui",
+      "level-design",
+      "porting",
+      "certification"
     ],
     "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
     "description": "Gameplay features, UI and levels, and the whole Xbox port.",
@@ -116,11 +139,16 @@
     "title": "Soul Shifter",
     "year": "2020–2023",
     "category": "indie",
-    "tech": [
-      "Unity",
-      "C#",
-      "Xbox",
-      "Pixel art"
+    "skills": [
+      "unity",
+      "csharp",
+      "xbox",
+      "gameplay",
+      "ai",
+      "pixel-art",
+      "2d",
+      "porting",
+      "certification"
     ],
     "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
     "description": "Dungeon action game. I built combat and enemies, drew enemies, weapons and bosses in pixel art, and handled the Xbox port.",
@@ -139,10 +167,10 @@
     "hidden": true,
     "year": "",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "3D"
+    "skills": [
+      "unity",
+      "csharp",
+      "3d"
     ],
     "role": "Solo developer",
     "description": "TODO: describe this project, then remove \"hidden\".",
@@ -158,9 +186,11 @@
     "title": "Abnormal Sea",
     "year": "2025",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "gameplay",
+      "ai"
     ],
     "role": "Solo developer",
     "description": "Arena action: fight waves of fish-like enemies.",
@@ -179,11 +209,12 @@
     "title": "Rolltate",
     "year": "2025",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "2D",
-      "Game jam"
+    "skills": [
+      "unity",
+      "csharp",
+      "2d",
+      "physics",
+      "game-jam"
     ],
     "role": "Solo developer",
     "description": "Rotate the rooms with A and D to guide a falling ball deeper, and grab clocks for extra time. Made for UDC Jam #35 (theme: Simplicity).",
@@ -203,9 +234,10 @@
     "title": "Noel Slide",
     "year": "2024",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "gameplay"
     ],
     "role": "Solo developer",
     "description": "Santa Claus slides down an ice track. A small holiday game.",
@@ -224,11 +256,12 @@
     "title": "Escape Mansion",
     "year": "2024",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "2D",
-      "Game jam"
+    "skills": [
+      "unity",
+      "csharp",
+      "2d",
+      "ai",
+      "game-jam"
     ],
     "role": "Developer",
     "description": "Top-down 8-bit horror: you wake up with no memory inside an old mansion and must find a way out. Made for Scream Jam 2024.",
@@ -247,10 +280,11 @@
     "title": "AskieOS",
     "year": "2023–2024",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "WebGL"
+    "skills": [
+      "unity",
+      "csharp",
+      "webgl",
+      "ui"
     ],
     "role": "Solo developer",
     "description": "Give two options and let the \"AI\" pick one, inside a retro neon console. Inspired by ask-the-octopus games.",
@@ -271,8 +305,11 @@
     "title": "Mar de Ideias",
     "year": "2020–2022",
     "category": "prototype",
-    "tech": [
-      "Construct 2"
+    "skills": [
+      "construct",
+      "2d",
+      "ui",
+      "education"
     ],
     "role": "Developer",
     "description": "Educational quiz game with 24 screens of questions and feedback.",
@@ -294,10 +331,12 @@
     "title": "What the X",
     "year": "2026",
     "category": "prototype",
-    "tech": [
-      "Unity 6",
-      "C#",
-      "URP"
+    "skills": [
+      "unity",
+      "csharp",
+      "urp",
+      "mobile",
+      "procedural"
     ],
     "role": "Solo developer",
     "description": "Math puzzle game with a procedurally animated cat. Built as a proof of concept for a casual mobile game.",
@@ -317,10 +356,12 @@
     "title": "Web Walk",
     "year": "2025",
     "category": "prototype",
-    "tech": [
-      "Unity 6",
-      "C#",
-      "URP"
+    "skills": [
+      "unity",
+      "csharp",
+      "urp",
+      "gameplay",
+      "ui"
     ],
     "role": "Solo developer",
     "description": "Guide a spider across its web, from point to point.",
@@ -331,16 +372,19 @@
       "next": "Demo WebGL em breve"
     },
     "links": {},
-    "demo": null
+    "demo": null,
+    "cover": "assets/img/web-walk.jpg"
   },
   {
     "id": "asimov-beat-dance",
     "title": "Asimov Beat Dance",
     "year": "2024",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "audio",
+      "gameplay"
     ],
     "role": "Solo developer",
     "description": "Rhythm game prototype that spawns notes from the song's BPM and audio spectrum.",
@@ -358,9 +402,11 @@
     "title": "Draw Your Bow",
     "year": "2023–2024",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "physics",
+      "gameplay"
     ],
     "role": "Solo developer",
     "description": "Draw the shot with the mouse and hit the stickman targets.",
@@ -378,9 +424,10 @@
     "title": "Shop Cart Tower",
     "year": "2023",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#"
+    "skills": [
+      "unity",
+      "csharp",
+      "physics"
     ],
     "role": "Solo developer",
     "description": "Drag products from the shelves into the cart and stack them as high as you can.",
@@ -398,31 +445,36 @@
     "title": "Short Circuit",
     "year": "2022–2023",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "Input System"
+    "skills": [
+      "unity",
+      "csharp",
+      "input-system",
+      "2d",
+      "physics",
+      "level-design"
     ],
     "role": "Solo developer",
-    "description": "2D platformer set in a laboratory, with ragdoll deaths and tilemap levels.",
+    "description": "2D puzzle platformer in a test lab: spawn clones to get past lasers and traps across 20 stages, with ragdoll deaths and a par for each stage.",
     "next": "WebGL demo coming soon",
     "pt": {
       "role": "Desenvolvedor solo",
-      "description": "Plataforma 2D num laboratório, com mortes em ragdoll e fases em tilemap.",
+      "description": "Plataforma 2D de quebra-cabeça num laboratório de testes: crie clones para passar por lasers e armadilhas em 20 fases, com mortes em ragdoll e um par para cada fase.",
       "next": "Demo WebGL em breve"
     },
     "links": {},
-    "demo": null
+    "demo": null,
+    "cover": "assets/img/short-circuit.jpg"
   },
   {
     "id": "nikoto",
     "title": "NIKOTO",
     "year": "2022",
     "category": "prototype",
-    "tech": [
-      "Unity",
-      "C#",
-      "3D"
+    "skills": [
+      "unity",
+      "csharp",
+      "3d",
+      "gameplay"
     ],
     "role": "Solo developer",
     "description": "First-person survival horror about exploring a place that feels wrong, with hunger and thirst.",
@@ -440,8 +492,10 @@
     "title": "Little Buddies",
     "year": "2019–2021",
     "category": "prototype",
-    "tech": [
-      "Construct 2"
+    "skills": [
+      "construct",
+      "2d",
+      "multiplayer"
     ],
     "role": "Solo developer",
     "description": "Local two-player shooter: a cop and a robber fight on a platform stage.",
@@ -460,8 +514,10 @@
     "title": "Pong",
     "year": "2020",
     "category": "prototype",
-    "tech": [
-      "Construct 2"
+    "skills": [
+      "construct",
+      "2d",
+      "ai"
     ],
     "role": "Solo developer",
     "description": "Pong against a bot or a friend on the same keyboard, with a tutorial and a victory screen.",

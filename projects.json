@@ -15,7 +15,8 @@
       "role": "Líder da feature de co-op · Mega Cat Studios",
       "description": "Liderei a equipe que desenvolveu e entregou o modo multijogador cooperativo e planejei o trabalho de estabilidade de um dos modos do jogo no PS5."
     },
-    "links": {}
+    "links": {},
+    "cover": "assets/img/gow.jpg"
   },
   {
     "id": "backyard-baseball",
@@ -70,7 +71,8 @@
       "role": "Desenvolvedor generalista · Mega Cat Studios",
       "description": "Features de gameplay, correção de bugs e suporte pós-lançamento."
     },
-    "links": {}
+    "links": {},
+    "cover": "assets/img/wcbm2.jpg"
   },
   {
     "id": "no-dead-ends",
@@ -173,6 +175,30 @@
     "playableOn": "itch"
   },
   {
+    "id": "rolltate",
+    "title": "Rolltate",
+    "year": "2025",
+    "category": "prototype",
+    "tech": [
+      "Unity",
+      "C#",
+      "2D",
+      "Game jam"
+    ],
+    "role": "Solo developer",
+    "description": "Rotate the rooms with A and D to guide a falling ball deeper, and grab clocks for extra time. Made for UDC Jam #35 (theme: Simplicity).",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Gire as salas com A e D para guiar uma bola em queda cada vez mais fundo e pegue relógios para ganhar tempo. Feito para a UDC Jam #35 (tema: simplicidade)."
+    },
+    "cover": "assets/img/rolltate.jpg",
+    "coverFit": "contain",
+    "links": {
+      "itch": "https://t-ago.itch.io/rolltate"
+    },
+    "playableOn": "itch"
+  },
+  {
     "id": "noel-slide",
     "title": "Noel Slide",
     "year": "2024",
@@ -190,6 +216,53 @@
     "cover": "assets/img/noel-slide.jpg",
     "links": {
       "itch": "https://t-ago.itch.io/noel-slide"
+    },
+    "playableOn": "itch"
+  },
+  {
+    "id": "escape-mansion",
+    "title": "Escape Mansion",
+    "year": "2024",
+    "category": "prototype",
+    "tech": [
+      "Unity",
+      "C#",
+      "2D",
+      "Game jam"
+    ],
+    "role": "Developer",
+    "description": "Top-down 8-bit horror: you wake up with no memory inside an old mansion and must find a way out. Made for Scream Jam 2024.",
+    "pt": {
+      "role": "Desenvolvedor",
+      "description": "Terror 8-bit visto de cima: você acorda sem memória numa mansão antiga e precisa achar a saída. Feito para a Scream Jam 2024."
+    },
+    "cover": "assets/img/escape-mansion.jpg",
+    "links": {
+      "itch": "https://t-ago.itch.io/escape-mansion"
+    },
+    "playableOn": "itch"
+  },
+  {
+    "id": "askieos",
+    "title": "AskieOS",
+    "year": "2023–2024",
+    "category": "prototype",
+    "tech": [
+      "Unity",
+      "C#",
+      "WebGL"
+    ],
+    "role": "Solo developer",
+    "description": "Give two options and let the \"AI\" pick one, inside a retro neon console. Inspired by ask-the-octopus games.",
+    "next": "In development",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Dê duas opções e deixe a \"IA\" escolher uma, dentro de um console retrô em neon. Inspirado nos jogos de perguntar ao polvo.",
+      "next": "Em desenvolvimento"
+    },
+    "cover": "assets/img/askie-os.jpg",
+    "links": {
+      "itch": "https://t-ago.itch.io/askieos"
     },
     "playableOn": "itch"
   },
@@ -212,7 +285,9 @@
     "links": {
       "itch": "https://t-ago.itch.io/mar-de-ideias"
     },
-    "playableOn": "itch"
+    "playableOn": "itch",
+    "cover": "assets/img/mar-de-ideias.jpg",
+    "coverFit": "contain"
   },
   {
     "id": "what-the-x",

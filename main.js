@@ -212,7 +212,7 @@ for (const button of filterButtons) {
 
 applyLanguage(pickLanguage());
 
-fetch('projects.json?v=2')
+fetch('projects.json?v=3')
   .then(r => r.json())
   .then(data => { projects = data.filter(p => !p.hidden); render(currentFilter); })
   .catch(() => { grid.textContent = t('card.loadError'); });

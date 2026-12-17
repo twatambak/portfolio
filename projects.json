@@ -7,6 +7,10 @@
     "tech": ["Unity", "C#", "PS5"],
     "role": "Co-op Feature Lead · Mega Cat Studios",
     "description": "Led the team that built and shipped the co-op multiplayer mode, and planned the stability work for one of the game's modes on PS5.",
+    "pt": {
+      "role": "Líder da feature de co-op · Mega Cat Studios",
+      "description": "Liderei a equipe que desenvolveu e entregou o modo multijogador cooperativo e planejei o trabalho de estabilidade de um dos modos do jogo no PS5."
+    },
     "links": {}
   },
   {
@@ -17,6 +21,10 @@
     "tech": ["Unity", "C#", "Xbox"],
     "role": "Xbox Porting Lead · Mega Cat Studios",
     "description": "Led the Xbox port through certification and post-launch support: performance, memory profiling and critical bug fixing.",
+    "pt": {
+      "role": "Líder do port para Xbox · Mega Cat Studios",
+      "description": "Liderei o port para Xbox até a certificação e o suporte pós-lançamento: desempenho, análise de memória e correção de bugs críticos."
+    },
     "links": {}
   },
   {
@@ -27,6 +35,10 @@
     "tech": ["Unity", "C#"],
     "role": "Generalist Engineer · Mega Cat Studios",
     "description": "Gameplay features, bug fixing and post-launch support.",
+    "pt": {
+      "role": "Desenvolvedor generalista · Mega Cat Studios",
+      "description": "Features de gameplay, correção de bugs e suporte pós-lançamento."
+    },
     "links": {}
   },
   {
@@ -37,6 +49,10 @@
     "tech": ["Unity", "C#"],
     "role": "Game Director & Lead Developer · Innominatum Digital",
     "description": "Indie game in development, built around a collection of minigames. I set the vision and architecture and program the core systems.",
+    "pt": {
+      "role": "Diretor de jogo e desenvolvedor principal · Innominatum Digital",
+      "description": "Jogo indie em desenvolvimento, construído em torno de uma coleção de minigames. Defino a visão e a arquitetura e programo os sistemas centrais."
+    },
     "links": {}
   },
   {
@@ -47,6 +63,11 @@
     "tech": ["Unity", "C#", "Xbox"],
     "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
     "description": "Gameplay features, UI and levels, and the whole Xbox port.",
+    "pt": {
+      "role": "Desenvolvedor generalista e líder de port · Innominatum Digital",
+      "description": "Features de gameplay, interface e fases, além de todo o port para Xbox."
+    },
+    "cover": "assets/img/dash-and-swing.jpg",
     "links": {}
   },
   {
@@ -57,7 +78,25 @@
     "tech": ["Unity", "C#", "Xbox", "Pixel art"],
     "role": "Generalist Engineer & Porting Lead · Innominatum Digital",
     "description": "Dungeon action game. I built combat and enemies, drew enemies, weapons and bosses in pixel art, and handled the Xbox port.",
+    "pt": {
+      "role": "Desenvolvedor generalista e líder de port · Innominatum Digital",
+      "description": "Jogo de ação em masmorras. Desenvolvi o combate e os inimigos, desenhei inimigos, armas e chefes em pixel art e fiz o port para Xbox."
+    },
+    "cover": "assets/img/soul-shifter.jpg",
     "links": { "store": "https://innominatumdigital.itch.io/soul-shifter" }
+  },
+  {
+    "id": "slime-juice",
+    "title": "Slime Juice",
+    "hidden": true,
+    "year": "",
+    "category": "prototype",
+    "tech": ["Unity", "C#", "3D"],
+    "role": "Solo developer",
+    "description": "TODO: describe this project, then remove \"hidden\".",
+    "pt": { "role": "Desenvolvedor solo", "description": "" },
+    "cover": "assets/img/slimejuice.jpg",
+    "links": {}
   },
   {
     "id": "abnormal-sea",
@@ -67,6 +106,11 @@
     "tech": ["Unity", "C#"],
     "role": "Solo developer",
     "description": "Arena action: fight waves of fish-like enemies.",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Ação em arena: enfrente ondas de inimigos que parecem peixes."
+    },
+    "cover": "assets/img/abnormal-sea.jpg",
     "links": { "itch": "https://t-ago.itch.io/abnormal-sea" },
     "playableOn": "itch"
   },
@@ -78,6 +122,11 @@
     "tech": ["Unity", "C#"],
     "role": "Solo developer",
     "description": "Santa Claus slides down an ice track. A small holiday game.",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "O Papai Noel desce deslizando por uma pista de gelo. Um joguinho de fim de ano."
+    },
+    "cover": "assets/img/noel-slide.jpg",
     "links": { "itch": "https://t-ago.itch.io/noel-slide" },
     "playableOn": "itch"
   },
@@ -89,9 +138,14 @@
     "tech": ["Construct 2"],
     "role": "Developer",
     "description": "Educational quiz game with 24 screens of questions and feedback.",
+    "next": "Planned port to Pixi.js",
+    "pt": {
+      "role": "Desenvolvedor",
+      "description": "Quiz educativo com 24 telas de perguntas e feedback.",
+      "next": "Port para Pixi.js planejado"
+    },
     "links": { "itch": "https://t-ago.itch.io/mar-de-ideias" },
-    "playableOn": "itch",
-    "next": "Planned port to Pixi.js"
+    "playableOn": "itch"
   },
   {
     "id": "what-the-x",
@@ -101,9 +155,16 @@
     "tech": ["Unity 6", "C#", "URP"],
     "role": "Solo developer",
     "description": "Math puzzle game with a procedurally animated cat. Built as a proof of concept for a casual mobile game.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Jogo de quebra-cabeça matemático com um gato animado proceduralmente. Feito como prova de conceito de um jogo casual para celular.",
+      "next": "Demo WebGL em breve"
+    },
+    "cover": "assets/img/what-the-x.jpg",
+    "coverFit": "contain",
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "web-walk",
@@ -113,9 +174,14 @@
     "tech": ["Unity 6", "C#", "URP"],
     "role": "Solo developer",
     "description": "Guide a spider across its web, from point to point.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Guie uma aranha pela teia, de ponto em ponto.",
+      "next": "Demo WebGL em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "asimov-beat-dance",
@@ -125,9 +191,14 @@
     "tech": ["Unity", "C#"],
     "role": "Solo developer",
     "description": "Rhythm game prototype that spawns notes from the song's BPM and audio spectrum.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Protótipo de jogo de ritmo que gera as notas a partir do BPM e do espectro de áudio da música.",
+      "next": "Demo WebGL em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "draw-your-bow",
@@ -137,9 +208,14 @@
     "tech": ["Unity", "C#"],
     "role": "Solo developer",
     "description": "Draw the shot with the mouse and hit the stickman targets.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Desenhe o tiro com o mouse e acerte os alvos de palitinho.",
+      "next": "Demo WebGL em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "shop-cart-tower",
@@ -149,9 +225,14 @@
     "tech": ["Unity", "C#"],
     "role": "Solo developer",
     "description": "Drag products from the shelves into the cart and stack them as high as you can.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Arraste os produtos das prateleiras para o carrinho e empilhe o mais alto que conseguir.",
+      "next": "Demo WebGL em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "short-circuit",
@@ -161,9 +242,14 @@
     "tech": ["Unity", "C#", "Input System"],
     "role": "Solo developer",
     "description": "2D platformer set in a laboratory, with ragdoll deaths and tilemap levels.",
+    "next": "WebGL demo coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Plataforma 2D num laboratório, com mortes em ragdoll e fases em tilemap.",
+      "next": "Demo WebGL em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "WebGL demo coming soon"
+    "demo": null
   },
   {
     "id": "nikoto",
@@ -173,9 +259,14 @@
     "tech": ["Unity", "C#", "3D"],
     "role": "Solo developer",
     "description": "First-person survival horror about exploring a place that feels wrong, with hunger and thirst.",
+    "next": "Demo or gameplay video coming soon",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Terror de sobrevivência em primeira pessoa: explore um lugar estranho enquanto controla a fome e a sede.",
+      "next": "Demo ou vídeo de gameplay em breve"
+    },
     "links": {},
-    "demo": null,
-    "next": "Demo or gameplay video coming soon"
+    "demo": null
   },
   {
     "id": "little-buddies",
@@ -185,8 +276,13 @@
     "tech": ["Construct 2"],
     "role": "Solo developer",
     "description": "Local two-player shooter: a cop and a robber fight on a platform stage.",
-    "links": { "repo": "https://github.com/twatambak/little-buddies" },
-    "next": "Planned port to Pixi.js"
+    "next": "Planned port to Pixi.js",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Jogo de tiro para dois jogadores no mesmo computador: um policial e um ladrão se enfrentam num cenário de plataformas.",
+      "next": "Port para Pixi.js planejado"
+    },
+    "links": { "repo": "https://github.com/twatambak/little-buddies" }
   },
   {
     "id": "pong",
@@ -196,7 +292,12 @@
     "tech": ["Construct 2"],
     "role": "Solo developer",
     "description": "Pong against a bot or a friend on the same keyboard, with a tutorial and a victory screen.",
-    "links": { "repo": "https://github.com/twatambak/PongGame" },
-    "next": "Planned port to Pixi.js"
+    "next": "Planned port to Pixi.js",
+    "pt": {
+      "role": "Desenvolvedor solo",
+      "description": "Pong contra um bot ou contra um amigo no mesmo teclado, com tutorial e tela de vitória.",
+      "next": "Port para Pixi.js planejado"
+    },
+    "links": { "repo": "https://github.com/twatambak/PongGame" }
   }
 ]

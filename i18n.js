@@ -1,0 +1,117 @@
+// Portuguese strings. The English text lives in index.html itself (it is the default and what
+// search engines and link previews read); on switching back to English the saved originals return.
+// Keys match the data-i18n attributes. Values may contain inline HTML (<em>, <strong>).
+
+window.I18N_PT = {
+  'meta.title': 'Thiago L. Watambak · Gameplay Engineer',
+  'meta.description': 'Gameplay engineer de Unity e C# com mais de 6 anos lançando jogos para PC e consoles. Projetos, demos jogáveis, experiência e habilidades.',
+
+  'nav.about': 'Sobre',
+  'nav.projects': 'Projetos',
+  'nav.experience': 'Experiência',
+  'nav.skills': 'Habilidades',
+  'nav.contact': 'Contato',
+
+  'hero.eyebrow': 'Gameplay Engineer · Unity &amp; C# · Líder Técnico',
+  'hero.lead': 'Desenvolvo sistemas de gameplay, conduzo features do protótipo ao lançamento e levo jogos pela certificação de console. São seis anos lançando jogos para PC, PlayStation e Xbox.',
+  'hero.seeProjects': 'Ver projetos',
+  'hero.resume': 'Currículo (PDF)',
+  'hero.photoAlt': 'Foto de Thiago L. Watambak',
+
+  'hl.coop': 'Líder da feature de co-op',
+  'hl.xbox': '3 ports para Xbox',
+  'hl.cert': 'aprovados na certificação',
+  'hl.founder': 'Cofundador',
+
+  'about.p1': 'Sou gameplay engineer em Joinville (SC). Comecei no curso técnico em Informática do Instituto Federal de Santa Catarina, fazendo pequenos jogos em Construct 2 e Lua, e depois passei para Unity e C#.',
+  'about.p2': 'Desde 2022 trabalho na Mega Cat Studios, onde passei de desenvolvedor generalista a líder do port para Xbox de <em>WrestleQuest</em> e líder da feature de co-op de <em>God of War: Sons of Sparta</em>. Em paralelo, cofundei a Innominatum Digital, estúdio indie em que dirijo <em>No Dead Ends</em> e fiz os ports para Xbox de <em>Soul Shifter</em> e <em>Dash &amp; Swing</em>. Também tenho a Back2Byte, minha empresa, que desenvolve jogos e software para outras empresas.',
+  'about.p3': 'Gosto de arquitetura limpa, testes automatizados e ferramentas que deixam a equipe mais rápida, incluindo agentes de IA para código, usados com regras claras e testes de verdade por trás. Hoje curso Análise e Desenvolvimento de Sistemas na Univille.',
+
+  'projects.intro': 'Títulos profissionais, lançamentos indie e jogos menores, muitos jogáveis no navegador.',
+  'projects.filterLabel': 'Filtrar projetos',
+  'filter.all': 'Todos',
+  'filter.playable': 'Jogáveis',
+  'filter.professional': 'Profissionais',
+  'filter.indie': 'Indie',
+  'filter.prototype': 'Protótipos e jams',
+
+  'exp.mc.when': 'abr 2022 – dez 2026',
+  'exp.mc.r1': 'Prototipagem, Ferramentas e P&amp;D',
+  'exp.mc.r1a': 'Construí em uma semana, a partir de um projeto vazio e com agentes de IA, um protótipo jogável de ação com veículos na Unity: movimento com física, combate orientado a dados, IA de inimigos, um chefe e mais de 400 testes automatizados.',
+  'exp.mc.r1b': 'Criei um mesclador de malhas em tempo de execução para fases procedurais que mantém as distâncias de LOD e o frustum culling.',
+  'exp.mc.r1c': 'Escrevi as diretrizes de engenharia para agentes de IA (regras de arquitetura, política de testes, fuzz tests).',
+  'exp.mc.r2': 'Líder da feature de co-op · <em>God of War: Sons of Sparta</em>',
+  'exp.mc.r2when': 'fev 2025 – mar 2026',
+  'exp.mc.r2a': 'Liderei a equipe que projetou, arquitetou e entregou o modo multijogador cooperativo.',
+  'exp.mc.r2b': 'Fui responsável pelo planejamento das sprints, divisão de tarefas, code review e padrões de qualidade da feature.',
+  'exp.mc.r2c': 'Diagnostiquei crashes no PS5 em um modo de jogo e escrevi o plano de estabilidade e refatoração do sistema (cerca de 17 mil linhas em 80 arquivos).',
+  'exp.mc.r3': 'Líder do port para Xbox · <em>WrestleQuest</em>',
+  'exp.mc.r3when': 'mar 2023 – fev 2025',
+  'exp.mc.r3a': 'Promovido para liderar o port para Xbox até a certificação e o suporte pós-lançamento.',
+  'exp.mc.r3b': 'Conduzi otimização de desempenho, análise de memória e correção de bugs críticos para cumprir os prazos de submissão.',
+  'exp.mc.r4': 'Desenvolvedor generalista · <em>World Championship Boxing Manager 2</em>',
+  'exp.mc.r4when': 'abr 2022 – mar 2023',
+  'exp.mc.r4a': 'Implementei features de gameplay, corrigi bugs e dei suporte ao jogo depois do lançamento.',
+
+  'exp.b2b.title': 'Back2Byte · Fundador e desenvolvedor',
+  'exp.b2b.when': '2025 – atual',
+  'exp.b2b.logoAlt': 'Logo da Back2Byte',
+  'exp.b2b.a': 'Empresa própria que desenvolve jogos e software sob demanda para outras empresas.',
+  'exp.b2b.b': 'Entreguei um jogo de quebra-cabeça para navegador usado na campanha de marketing de um cliente, além do site do cliente com catálogo de produtos.',
+  'exp.b2b.c': 'Desenvolvo pacotes reutilizáveis para Unity (animação, utilitários de editor, auditoria de assets) que servem de base para projetos de clientes.',
+
+  'exp.innd.title': 'Innominatum Digital · Cofundador',
+  'exp.innd.when': 'jun 2020 – atual',
+  'exp.innd.logoAlt': 'Logo da Innominatum Digital',
+  'exp.innd.r1': 'Diretor de jogo e desenvolvedor principal · <em>No Dead Ends</em>',
+  'exp.innd.r1when': 'jun 2025 – atual',
+  'exp.innd.r1a': 'Defino a visão criativa, a arquitetura do projeto e a estratégia de marketing, e conduzo o planejamento entre as áreas.',
+  'exp.innd.r1b': 'Programo os sistemas centrais de gameplay, o framework de minigames e o fluxo compartilhado de pontuação e interface.',
+  'exp.innd.r2': 'Desenvolvedor generalista e líder de port · <em>Dash &amp; Swing</em>',
+  'exp.innd.r2when': 'jun 2023 – nov 2024',
+  'exp.innd.r2a': 'Desenvolvi features de gameplay, sistemas de interface e fases.',
+  'exp.innd.port': 'Único responsável pelo port para Xbox.',
+  'exp.innd.r3': 'Desenvolvedor generalista e líder de port · <em>Soul Shifter</em>',
+  'exp.innd.r3when': 'jun 2020 – jun 2023',
+  'exp.innd.r3a': 'Desenvolvi o combate e os inimigos e fiz a pixel art de inimigos, armas e chefes.',
+
+  'edu.title': 'Formação',
+  'edu.a': '<strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong> · Univille · 2025 – 2027 (previsão)',
+  'edu.b': '<strong>Técnico em Informática</strong> · Instituto Federal de Santa Catarina (IFSC) · 2014 – 2016',
+  'edu.c': '<strong>Técnico em Administração</strong> · E.E.B. Santa Cruz · 2014 – 2016',
+
+  'sk.engines': 'Engines e linguagens',
+  'sk.enginesP': 'Unity, C#, .NET, Git, Git LFS. Também Construct 2, Lua e web (HTML, CSS, JavaScript).',
+  'sk.gameplay': 'Gameplay e arquitetura',
+  'sk.gameplayP': 'Sistemas de gameplay, multijogador e co-op, padrões de projeto, SOLID, refatoração, ferramentas de editor, sistemas de interface.',
+  'sk.consoles': 'Consoles e desempenho',
+  'sk.consolesP': 'Port e certificação para Xbox, desenvolvimento para PS5, análise de memória, otimização de desempenho, depuração.',
+  'sk.testing': 'Testes e fluxos com IA',
+  'sk.testingP': 'Testes automatizados (NUnit, fuzz testing), agentes de IA para código, fluxos com planejamento, tarefas em paralelo e code review.',
+  'sk.leadership': 'Liderança',
+  'sk.leadershipP': 'Liderança técnica, mentoria, Agile/Scrum, planejamento de sprints, colaboração entre áreas.',
+  'sk.languages': 'Idiomas',
+  'sk.languagesP': 'Português (nativo), inglês (fluente), espanhol (básico).',
+
+  'contact.p': 'Aberto a vagas de gameplay engineer, remotas ou híbridas. O jeito mais rápido de falar comigo é por e-mail.',
+  'footer': 'Feito com HTML, CSS e JavaScript puros',
+  'player.full': 'Tela cheia',
+  'player.close': 'Fechar',
+
+  // Strings used by main.js when it builds the project cards.
+  'card.play': 'Jogar no navegador',
+  'card.playItch': 'Jogar no itch.io',
+  'card.store': 'Página da loja',
+  'card.source': 'Código',
+  'card.screenshot': 'Captura de tela de',
+  'card.loadError': 'Não foi possível carregar a lista de projetos.',
+};
+
+window.I18N_EN_UI = {
+  'card.play': 'Play in browser',
+  'card.playItch': 'Play on itch.io',
+  'card.store': 'Store page',
+  'card.source': 'Source',
+  'card.screenshot': 'Screenshot of',
+  'card.loadError': 'Could not load the project list.',
+};

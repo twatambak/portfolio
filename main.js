@@ -15,6 +15,7 @@ const searchInput = document.getElementById('project-search');
 const resultCount = document.getElementById('result-count');
 const clearButton = document.getElementById('clear-filters');
 const skillGroups = document.getElementById('skill-groups');
+const resumeLink = document.getElementById('resume-link');
 
 const PT = window.I18N_PT || {};
 const EN_UI = window.I18N_EN_UI || {};
@@ -430,7 +431,22 @@ function renderSkills(base) {
   }
 }
 
+// The resume follows the focus and the language: the Software Engineering focus gets the
+// software resume; every other focus (all, game dev, leadership) gets the game dev one.
+const RESUMES = {
+  gamedev: { file: 'GameDev', short: 'Game Dev', en: 'Game Dev', pt: 'Game Dev' },
+  software: { file: 'Software', short: 'Software', en: 'Software Engineering', pt: 'Engenharia de Software' },
+};
+
+function updateResume() {
+  const kind = state.preset === 'software' ? RESUMES.software : RESUMES.gamedev;
+  resumeLink.href = `assets/resume/Thiago-Watambak-Resume-${kind.file}-${lang === 'pt' ? 'PT' : 'EN'}.pdf`;
+  resumeLink.textContent = `${t('hero.resume')} · ${kind.short}`;
+  resumeLink.title = t('hero.resumeTitle').replace('{kind}', kind[lang]);
+}
+
 function update() {
+  updateResume();
   if (!projects.length) return;
   for (const b of presetButtons) {
     const on = b.dataset.preset === state.preset;
@@ -496,7 +512,7 @@ document.getElementById('player-full').addEventListener('click', () => playerFra
 readUrl();
 applyLanguage(pickLanguage());
 
-fetch('projects.json?v=6')
+fetch('projects.json?v=7')
   .then(r => r.json())
   .then(data => { projects = data.filter(p => !p.hidden); update(); })
   .catch(() => { grid.textContent = t('card.loadError'); });

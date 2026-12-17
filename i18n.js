@@ -16,6 +16,7 @@ window.I18N_PT = {
   'hero.lead': 'Desenvolvo sistemas de gameplay, conduzo features do protótipo ao lançamento e levo jogos pela certificação de console. São seis anos lançando jogos para PC, PlayStation e Xbox.',
   'hero.seeProjects': 'Ver projetos',
   'hero.resume': 'Currículo (PDF)',
+  'hero.resumeTitle': 'Currículo de {kind} em português. Muda com o foco e o idioma da página.',
   'hero.photoAlt': 'Foto de Thiago L. Watambak',
 
   'hl.coop': 'Líder da feature de co-op',
@@ -123,6 +124,8 @@ window.I18N_PT = {
 };
 
 window.I18N_EN_UI = {
+  'hero.resume': 'Resume (PDF)',
+  'hero.resumeTitle': '{kind} resume in English. It follows the page focus and language.',
   'card.play': 'Play in browser',
   'card.playItch': 'Play on itch.io',
   'card.store': 'Store page',
